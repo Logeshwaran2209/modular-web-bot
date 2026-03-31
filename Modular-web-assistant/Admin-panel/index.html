@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel - Modular Web Assistant</title>
+</head>
+
+<body>
+
+<!-- LOGIN FORM -->
+
+<div id="loginForm">
+
+<h2>Admin Login</h2>
+
+<input type="email" id="email" placeholder="Enter Email">
+<br><br>
+
+<input type="password" id="password" placeholder="Enter Password">
+<br><br>
+
+<button onclick="login()">Login</button>
+
+<p id="message"></p>
+
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" style="display:none;">
+
+<h1>Admin Dashboard</h1>
+
+<p><a href="https://modular-web-assistant-default-rtdb.asia-southeast1.firebasedatabase.app/" target="_blank">View Realtime Database</a> | <a href="https://console.firebase.google.com/project/modular-web-assistant/firestore" target="_blank">View Firestore Database</a></p>
+
+<button onclick="logout()">Logout</button>
+
+<hr>
+
+<h2>Add FAQ</h2>
+
+<input type="text" id="question" placeholder="Enter Question">
+<br><br>
+
+<textarea id="answer" placeholder="Enter Answer"></textarea>
+<br><br>
+
+<button onclick="addFAQ()">Add FAQ</button>
+
+<hr>
+
+<h2>Upload Text Content</h2>
+
+<textarea id="textContent" placeholder="Paste large text here"></textarea>
+<br><br>
+
+<button onclick="uploadText()">Upload & Split</button>
+
+<hr>
+
+<h2>Stored Data</h2>
+
+<!-- ID changed to match the loader in app.js -->
+<div id="storedData"></div>
+
+</div>
+
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
